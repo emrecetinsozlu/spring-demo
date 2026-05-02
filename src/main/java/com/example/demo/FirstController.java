@@ -9,7 +9,7 @@ import java.util.List;
 
 @RestController
 public class FirstController {
-
+    /*
     private final StudentRepository studentRepository;
 
     public FirstController(StudentRepository studentRepository) {
@@ -52,7 +52,7 @@ public class FirstController {
         return student;
     }
 
-
+    */
     //  ----------- - ------------------ --------------
 
 

@@ -14,10 +14,12 @@ public class School {
     private String name;
 
 
-
+    // burdaki mappedBy ile Student entity'sinde school'un tutulduğu field ile aynı isimde olmalı. Yani student entity'sinde school diye bir field var ve o field'ın ismi school, o zaman burada da mappedBy = "school" yazmalıyız.
     @OneToMany(
             mappedBy = "school",
             cascade = CascadeType.ALL)
+    //parent'level List in tutulduğu entit oluyor. Yani bu durumda school parent level oluyor.
+    //yani artık serialize ederken school'u serialize ederken students'ı da serialize edecek ama student'ı serialize ederken school'u serialize etmeyecek. bu sayede sonsuz döngüye girmemiş oluyoruz.
     @JsonManagedReference
     private List<Student> students;
 
