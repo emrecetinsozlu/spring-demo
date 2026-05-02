@@ -1,5 +1,8 @@
-package com.example.demo;
 
+
+package com.example.demo.studentprofile;
+
+import com.example.demo.student.Student;
 import jakarta.persistence.*;
 
 @Entity

@@ -1,6 +1,11 @@
-package com.example.demo;
+// feature based development yapacağız.
+//Yani her feature/belki de entity için bir folder açıp içerisine controller, service, mapper, dto gibi class'ları koyacağız. Bu sayede projemiz daha düzenli ve okunabilir olacak. Mesela School entity'si için school adında bir folder açıp içerisine SchoolController, SchoolService, SchoolMapper, SchoolDto class'larını koyacağız. Student entity'si için de student adında bir folder açıp içerisine StudentController, StudentService, StudentMapper, StudentDto class'larını koyacağız. Bu sayede hangi class'ın hangi entity ile ilgili olduğunu kolayca anlayabileceğiz.
+// bunu basitçe yapmak için package kısmına .school yazarak extradan bir klasör oluşturup iligili dosyayı bunun içine taşımasını intelj den istebiliriz.
+
+package com.example.demo.school;
 
 
+import com.example.demo.student.Student;
 import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 

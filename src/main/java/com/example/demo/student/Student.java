@@ -1,4 +1,4 @@
-package com.example.demo;
+package com.example.demo.student;
 
 
 
@@ -6,8 +6,9 @@ package com.example.demo;
 //class ımızı bir entity'ye dönüştüreceğiz
 //jpa bir entity oluşturmak için no-args consturctor'ı zorunlu kılar.
 
+import com.example.demo.school.School;
+import com.example.demo.studentprofile.StudentProfile;
 import com.fasterxml.jackson.annotation.JsonBackReference;
-import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 
 @Entity

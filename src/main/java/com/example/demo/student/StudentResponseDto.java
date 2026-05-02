@@ -1,4 +1,4 @@
-package com.example.demo;
+package com.example.demo.student;
 
 
 //Benzer bir yapıyı response için de yapalım.

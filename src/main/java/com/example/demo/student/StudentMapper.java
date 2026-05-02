@@ -1,6 +1,7 @@
-package com.example.demo;
+package com.example.demo.student;
 
 
+import com.example.demo.school.School;
 import org.springframework.stereotype.Service;
 
 @Service
