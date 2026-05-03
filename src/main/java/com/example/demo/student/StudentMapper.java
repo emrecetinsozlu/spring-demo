@@ -10,6 +10,10 @@ public class StudentMapper {
     // ----- MAPPER KULLANARAK DTO'YA DÖNÜŞTÜRME -----
     // DTO: Data Transfer Object, entity'lerimizi client'a dönerken kullanacağımız bir yapıdır. Entity'lerimiz genellikle veritabanı ile birebir ilişkili
     public Student toStudent(StudentDto dto){
+        //dto nun null check'ini yapalım
+        if(dto == null){
+           throw new NullPointerException(" ");
+        }
         Student student = new Student();
         student.setFirstName(dto.firstName());
         student.setLastName(dto.lastName());
