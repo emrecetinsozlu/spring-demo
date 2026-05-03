@@ -19,3 +19,9 @@ public class SchoolMapper {
         );
     }
 }
+
+
+// Class'larımız içerisindeki methodlara test yazabiliyoruz.
+// folder structure'da main ve test olmak üzere iki tane folder var. main'in altında yazdığımız class'ların aynısını test'in altında da oluşturuyoruz. test'in altındaki class'larda ise main'deki class'ların methodlarını test ediyoruz. Bu şekilde yazdığımız kodun doğru çalışıp çalışmadığını kontrol edebiliyoruz.
+// aynı folder structure ı koruyacağız.
+// test yazmak istediğimiz sınıfın adına sağ tıklayıp generate diyerek test class oluşturabiliriz
